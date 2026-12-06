@@ -1,10 +1,10 @@
-# Leadsales para Claude
+# Leadsales: CRM para WhatsApp, TikTok y redes sociales en Claude
 
-![Leadsales](./assets/leadsales-512.png)
+![Leadsales](./.claude-plugin/icon.png)
 
-Plugin oficial de flujos de trabajo de **Leadsales** para Claude (chat, Cowork y Claude Code). Conecta tu espacio de trabajo de Leadsales mediante el servidor MCP remoto oficial e incluye cinco skills especializados para operar tu CRM por WhatsApp con menos llamadas, sin errores de ventana de 24 horas y con confirmación humana en Leadsales para acciones sensibles.
+Conecta tu **CRM para WhatsApp, TikTok, Instagram y Facebook Messenger** directamente en Claude (chat, Cowork y Claude Code). Crea, configura y prueba en sandbox tu **agente de IA para WhatsApp** (Lead Agent), da seguimiento diario a tus leads, ordena tus embudos de ventas y consulta reportes semanales desde el servidor MCP remoto oficial de Leadsales, con confirmación humana en Leadsales para acciones sensibles.
 
-> **English summary:** Official Leadsales workflow plugin for Claude (chat, Cowork, and Claude Code). Connects to Leadsales' remote MCP server (`https://mcp.leadsales.services/mcp`) over OAuth 2.1 and adds five workflow skills for daily follow-up triage, pipeline hygiene and bulk operations, weekly business and seller reviews, Lead Agent auditing/tuning, and workspace access onboarding. Generally available for Leadsales **Professional** and **Advanced** plans.
+> **English summary:** Official Leadsales plugin for Claude (chat, Cowork, and Claude Code): a CRM for WhatsApp, TikTok, Instagram, and Messenger. Build, tune, and sandbox-test your AI sales agent for WhatsApp (Lead Agent), triage daily follow-ups, clean sales pipelines, and review weekly sales and ad performance through Leadsales' remote MCP server (`https://mcp.leadsales.services/mcp`) over OAuth 2.1. Generally available for Leadsales **Professional** and **Advanced** plans.
 
 ---
 
@@ -26,11 +26,11 @@ Este plugin **no ejecuta código local, scripts de shell ni binarios**. Solo dec
 
 ### Skills incluidos
 
-1. **`daily-follow-up-and-triage`** — Seguimiento diario y priorización de respuestas pendientes usando lecturas por lote, verificación obligatoria de ventana de 24 h de WhatsApp Business API (`check_send_readiness`) y uso de plantillas aprobadas cuando la ventana está cerrada.
-2. **`pipeline-hygiene-and-bulk-ops`** — Limpieza de embudos, cierres (`record_lead_close`), archivado no destructivo (`archive_lead`) y uso automático de operaciones masivas con revisión en navegador (`prepare_bulk_lead_action`) cuando el cambio afecta a más de 5 leads.
-3. **`weekly-business-and-seller-review`** — Reportes semanales de negocio, desempeño de vendedores, tiempos de respuesta, salud de embudos y reportes de anuncios CTWA (`get_business_report`, `get_ad_lead_report`, `show_ad_lead_report`), preservando zonas horarias, denominadores y secciones no disponibles sin inventar ceros.
-4. **`lead-agent-audit-and-tuning`** — Auditoría de sesiones y resultados de Lead Agent, lectura de configuración y conocimiento, propuestas JSON Patch y pruebas en sandbox con aprobación humana obligatoria en `review_url` antes de publicar.
-5. **`workspace-onboarding-and-access-guide`** — Diagnóstico de cuenta, rol, plan, línea de WhatsApp Business API y límites de uso; guía de reconexión, alcance de permisos y resolución de bloqueos de acceso.
+1. **`daily-follow-up-and-triage`**: Seguimiento diario y priorización de respuestas pendientes en WhatsApp, TikTok, Instagram y Messenger usando lecturas por lote, verificación obligatoria de ventana de 24 h de WhatsApp Business API (`check_send_readiness`) y plantillas aprobadas cuando la ventana está cerrada.
+2. **`pipeline-hygiene-and-bulk-ops`**: Limpieza de embudos, cierres (`record_lead_close`), archivado no destructivo (`archive_lead`) y uso automático de operaciones masivas con revisión en navegador (`prepare_bulk_lead_action`) cuando el cambio afecta a más de 5 leads.
+3. **`weekly-business-and-seller-review`**: Reportes semanales de negocio, desempeño de vendedores, tiempos de respuesta, salud de embudos y reportes de anuncios Click-to-WhatsApp (`get_business_report`, `get_ad_lead_report`, `show_ad_lead_report`), preservando zonas horarias, denominadores y secciones no disponibles sin inventar ceros.
+4. **`lead-agent-audit-and-tuning`**: Crea, configura, audita y prueba en sandbox tu agente de IA para WhatsApp (Lead Agent): lectura de sesiones, configuración y conocimiento, propuestas JSON Patch y pruebas en sandbox con aprobación humana obligatoria en `review_url` antes de publicar.
+5. **`workspace-onboarding-and-access-guide`**: Diagnóstico de cuenta, rol, plan, línea de WhatsApp Business API y límites de uso; guía de reconexión, alcance de permisos y resolución de bloqueos de acceso.
 
 ---
 

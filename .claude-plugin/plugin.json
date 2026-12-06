@@ -3,7 +3,7 @@
   "name": "leadsales",
   "displayName": "Leadsales",
   "version": "1.0.0",
-  "description": "Conecta tu CRM de Leadsales en Claude para seguimiento diario de leads, higiene de embudos, reportes semanales de negocio, auditoría de Lead Agent y configuración de acceso.",
+  "description": "CRM para WhatsApp, TikTok y redes sociales en Claude. Crea, entrena y prueba tu agente de IA para WhatsApp, da seguimiento a tus leads, ordena tus embudos y mide tus ventas.",
   "author": {
     "name": "Leadsales",
     "email": "ayuda@leadsales.io",
@@ -19,10 +19,13 @@
   "termsOfServiceUrl": "https://leadsales.io/terminos-y-condiciones/",
   "keywords": [
     "leadsales",
-    "crm",
+    "crm-whatsapp",
     "whatsapp",
-    "sales",
+    "tiktok",
+    "redes-sociales",
+    "agente-ia-whatsapp",
     "ventas",
+    "crm",
     "lead-agent",
     "latam"
   ]
