@@ -3,7 +3,7 @@
   "name": "leadsales",
   "displayName": "Leadsales",
   "version": "1.0.0",
-  "description": "CRM para WhatsApp, TikTok y redes sociales en Claude. Crea, entrena y prueba tu agente de IA para WhatsApp, da seguimiento a tus leads, ordena tus embudos y mide tus ventas.",
+  "description": "CRM para WhatsApp Business, TikTok y redes sociales en Claude. Crea, entrena y prueba tu agente de IA para WhatsApp, da seguimiento a tus leads, ordena embudos y mide ventas.",
   "author": {
     "name": "Leadsales",
     "email": "ayuda@leadsales.io",
@@ -19,13 +19,13 @@
   "termsOfServiceUrl": "https://leadsales.io/terminos-y-condiciones/",
   "keywords": [
     "leadsales",
+    "WhatsApp Business",
     "crm-whatsapp",
     "whatsapp",
     "tiktok",
     "redes-sociales",
     "agente-ia-whatsapp",
     "ventas",
-    "crm",
     "lead-agent",
     "latam"
   ]

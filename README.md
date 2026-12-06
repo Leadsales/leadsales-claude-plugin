@@ -1,10 +1,10 @@
-# Leadsales: CRM para WhatsApp, TikTok y redes sociales en Claude
+# Leadsales: CRM para WhatsApp Business, TikTok y redes sociales en Claude
 
 ![Leadsales](./.claude-plugin/icon.png)
 
-Conecta tu **CRM para WhatsApp, TikTok, Instagram y Facebook Messenger** directamente en Claude (chat, Cowork y Claude Code). Crea, configura y prueba en sandbox tu **agente de IA para WhatsApp** (Lead Agent), da seguimiento diario a tus leads, ordena tus embudos de ventas y consulta reportes semanales desde el servidor MCP remoto oficial de Leadsales, con confirmación humana en Leadsales para acciones sensibles.
+Conecta tu **CRM para WhatsApp Business, TikTok, Instagram y Facebook Messenger** directamente en Claude (chat, Cowork y Claude Code). Crea, configura y prueba en sandbox tu **agente de IA para WhatsApp** (Lead Agent), da seguimiento diario a tus leads, ordena tus embudos de ventas y consulta reportes semanales desde el servidor MCP remoto oficial de Leadsales, con confirmación humana en Leadsales para acciones sensibles.
 
-> **English summary:** Official Leadsales plugin for Claude (chat, Cowork, and Claude Code): a CRM for WhatsApp, TikTok, Instagram, and Messenger. Build, tune, and sandbox-test your AI sales agent for WhatsApp (Lead Agent), triage daily follow-ups, clean sales pipelines, and review weekly sales and ad performance through Leadsales' remote MCP server (`https://mcp.leadsales.services/mcp`) over OAuth 2.1. Generally available for Leadsales **Professional** and **Advanced** plans.
+> **English summary:** Official Leadsales plugin for Claude (chat, Cowork, and Claude Code): a CRM for WhatsApp Business, TikTok, Instagram, and Messenger. Build, tune, and sandbox-test your AI sales agent for WhatsApp (Lead Agent), triage daily follow-ups, clean sales pipelines, and review weekly sales and ad performance through Leadsales' remote MCP server (`https://mcp.leadsales.services/mcp`) over OAuth 2.1. Generally available for Leadsales **Professional** and **Advanced** plans.
 
 ---
 
