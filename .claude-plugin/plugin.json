@@ -1,0 +1,29 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "leadsales",
+  "displayName": "Leadsales",
+  "version": "1.0.0",
+  "description": "Conecta tu CRM de Leadsales en Claude para seguimiento diario de leads, higiene de embudos, reportes semanales de negocio, auditoría de Lead Agent y configuración de acceso.",
+  "author": {
+    "name": "Leadsales",
+    "email": "ayuda@leadsales.io",
+    "url": "https://leadsales.io"
+  },
+  "homepage": "https://mcp.leadsales.services/setup/claude",
+  "repository": "https://github.com/Leadsales/leadsales-claude-plugin",
+  "license": "MIT",
+  "icon": "./assets/leadsales-512.png",
+  "documentationUrl": "https://mcp.leadsales.services/setup/claude",
+  "supportUrl": "https://leadsales.io",
+  "privacyPolicyUrl": "https://leadsales.io/aviso-y-privacidad/",
+  "termsOfServiceUrl": "https://leadsales.io/terminos-y-condiciones/",
+  "keywords": [
+    "leadsales",
+    "crm",
+    "whatsapp",
+    "sales",
+    "ventas",
+    "lead-agent",
+    "latam"
+  ]
+}

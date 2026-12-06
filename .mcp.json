@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leadsales": {
+      "type": "http",
+      "url": "https://mcp.leadsales.services/mcp"
+    }
+  }
+}
