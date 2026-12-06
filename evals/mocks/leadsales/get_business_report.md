@@ -28,5 +28,5 @@
       "sent_count": 40
     }
   },
-  "next_action_url": "https://app.leadsales.io/reports"
+  "next_action_url": "https://crm.leadsales.services/reports"
 }

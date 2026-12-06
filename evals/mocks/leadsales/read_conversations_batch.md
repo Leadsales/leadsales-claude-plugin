@@ -6,7 +6,7 @@
       "channel": "WHATSAPP_API",
       "window_status": "closed",
       "citation": {
-        "conversation_url": "https://app.leadsales.io/chats/11111111-1111-4111-8111-111111111101"
+        "conversation_url": "https://crm.leadsales.services/chats/11111111-1111-4111-8111-111111111101"
       },
       "messages": [
         {
@@ -22,7 +22,7 @@
       "channel": "WHATSAPP_API",
       "window_status": "open",
       "citation": {
-        "conversation_url": "https://app.leadsales.io/chats/11111111-1111-4111-8111-111111111102"
+        "conversation_url": "https://crm.leadsales.services/chats/11111111-1111-4111-8111-111111111102"
       },
       "messages": [
         {
