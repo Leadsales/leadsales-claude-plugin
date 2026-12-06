@@ -12,7 +12,7 @@
   "homepage": "https://mcp.leadsales.services/setup/claude",
   "repository": "https://github.com/Leadsales/leadsales-claude-plugin",
   "license": "MIT",
-  "icon": "./assets/leadsales-512.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mcp.leadsales.services/setup/claude",
   "supportUrl": "https://leadsales.io",
   "privacyPolicyUrl": "https://leadsales.io/aviso-y-privacidad/",
