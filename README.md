@@ -1,7 +1,5 @@
 # Leadsales: CRM para WhatsApp Business, TikTok y redes sociales en Claude
 
-![Leadsales](./.claude-plugin/icon.png)
-
 Conecta tu **CRM para WhatsApp Business, TikTok, Instagram y Facebook Messenger** directamente en Claude (chat, Cowork y Claude Code). Crea, configura y prueba en sandbox tu **agente de IA para WhatsApp** (Lead Agent), da seguimiento diario a tus leads, ordena tus embudos de ventas y consulta reportes semanales desde el servidor MCP remoto oficial de Leadsales, con confirmación humana en Leadsales para acciones sensibles.
 
 > **English summary:** Official Leadsales plugin for Claude (chat, Cowork, and Claude Code): a CRM for WhatsApp Business, TikTok, Instagram, and Messenger. Build, tune, and sandbox-test your AI sales agent for WhatsApp (Lead Agent), triage daily follow-ups, clean sales pipelines, and review weekly sales and ad performance through Leadsales' remote MCP server (`https://mcp.leadsales.services/mcp`) over OAuth 2.1. Generally available for Leadsales **Professional** and **Advanced** plans.
@@ -11,7 +9,7 @@ Conecta tu **CRM para WhatsApp Business, TikTok, Instagram y Facebook Messenger*
 ## Requisitos y elegibilidad
 
 - Cuenta activa de **Leadsales** con membresía vinculada (`linked`) en un espacio de trabajo con plan **Profesional** o **Avanzado**.
-- Los espacios con plan Básico o sin suscripción activa ven una pantalla de actualización durante la conexión antes de emitir credenciales.
+- Los espacios con plan Básico o sin suscripción activa ven una pantalla de actualización durante la conexión antes de completar la autorización.
 - Cada usuario conecta su propia cuenta y elige **un espacio de trabajo** por conexión. El servidor aplica de forma estricta el rol (`OWNER`, `ADMIN`, `SELLER`), los embudos públicos y los embudos privados asignados a esa persona.
 
 ---
@@ -20,7 +18,7 @@ Conecta tu **CRM para WhatsApp Business, TikTok, Instagram y Facebook Messenger*
 
 ### Servidor MCP remoto
 
-Este plugin **no ejecuta código local, scripts de shell ni binarios**. Solo declara el servidor MCP remoto oficial en `.mcp.json`:
+Este plugin **no ejecuta código local ni binarios**. Solo se conecta al servidor MCP remoto oficial de Leadsales:
 
 - **Endpoint:** `https://mcp.leadsales.services/mcp` (transporte Streamable HTTP con OAuth 2.1 + PKCE).
 
@@ -39,8 +37,8 @@ Este plugin **no ejecuta código local, scripts de shell ni binarios**. Solo dec
 Al instalar y autorizar este plugin, tus solicitudes pasan únicamente por los siguientes servicios:
 
 1. **Autenticación y autorización (OAuth 2.1):**
-   - **Leadsales Connect (`https://mcp.leadsales.services/connect/*`)** y **Firebase Authentication** verifican tu inicio de sesión en el navegador (el formulario web nunca envía tu contraseña al servidor MCP; solo envía el token verificado de Firebase).
-   - **WorkOS AuthKit** gestiona el flujo OAuth 2.1 + PKCE y emite tokens acotados al espacio de trabajo elegido.
+   - **Leadsales Connect** y **Firebase Authentication** verifican tu inicio de sesión en el navegador (el formulario web nunca envía tu contraseña al servidor MCP; solo envía la sesión verificada de Firebase).
+   - **WorkOS AuthKit** gestiona el flujo OAuth 2.1 + PKCE y emite acceso acotado al espacio de trabajo elegido.
 2. **Operaciones del CRM (`https://mcp.leadsales.services/mcp`):**
    - **Datos que se leen y entregan a Claude (Anthropic):** según las consultas que tú solicites y tus permisos, el servidor devuelve datos de leads, nombres, teléfonos, notas, mensajes de conversación, etiquetas, embudos, etapas, miembros del espacio, estadísticas de negocio y configuración o sesiones de Lead Agent.
    - **Cambios y envíos que puedes solicitar explícitamente:** actualizaciones de leads (etiquetas, notas, etapas, responsable, campos, cierres, archivo, borradores y pausa del Lead Agent), preparación de mensajes individuales o programados por WhatsApp Business API, propuestas de configuración/conocimiento de Lead Agent (publicadas solo tras aprobación en Leadsales), operaciones masivas revisadas y sugerencias de producto (`submit_feedback`, solo cuando tú lo pides expresamente y sin datos de clientes).
@@ -52,9 +50,9 @@ Al usar este plugin en Claude, los resultados devueltos por tus consultas son pr
 
 ---
 
-## Instalación y pruebas
+## Enlaces y soporte
 
 - **Guía de conexión en Claude:** [mcp.leadsales.services/setup/claude](https://mcp.leadsales.services/setup/claude)
-- **Política de privacidad:** [leadsales.io/aviso-y-privacidad/](https://leadsales.io/aviso-y-privacidad/)
+- **Política de privacidad (Privacy Policy):** [Privacy Policy: leadsales.io/aviso-y-privacidad/](https://leadsales.io/aviso-y-privacidad/)
 - **Términos de servicio:** [leadsales.io/terminos-y-condiciones/](https://leadsales.io/terminos-y-condiciones/)
 - **Soporte:** [ayuda@leadsales.io](mailto:ayuda@leadsales.io)

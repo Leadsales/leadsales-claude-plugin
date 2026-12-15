@@ -1,8 +1,7 @@
 {
-  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "leadsales",
   "displayName": "Leadsales",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "CRM para WhatsApp Business, TikTok y redes sociales en Claude. Crea, entrena y prueba tu agente de IA para WhatsApp, da seguimiento a tus leads, ordena embudos y mide ventas.",
   "author": {
     "name": "Leadsales",
@@ -13,10 +12,6 @@
   "repository": "https://github.com/Leadsales/leadsales-claude-plugin",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://mcp.leadsales.services/setup/claude",
-  "supportUrl": "https://leadsales.io",
-  "privacyPolicyUrl": "https://leadsales.io/aviso-y-privacidad/",
-  "termsOfServiceUrl": "https://leadsales.io/terminos-y-condiciones/",
   "keywords": [
     "leadsales",
     "WhatsApp Business",
