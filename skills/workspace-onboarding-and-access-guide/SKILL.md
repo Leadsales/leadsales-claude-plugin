@@ -22,8 +22,8 @@ Llama en paralelo a las herramientas de diagnóstico disponibles:
 2. **Un espacio de trabajo por conexión OAuth (sin `workspace_id` en herramientas):**
    - Cada conexión OAuth en Claude queda vinculada a **un solo espacio de trabajo** elegido en la pantalla de autorización.
    - Ninguna herramienta acepta un parámetro `workspace_id` para cruzar a otro espacio.
-   - Para cambiar a otro espacio de trabajo: abre **Customize → Connectors** en Claude, selecciona **Leadsales**, desconecta la cuenta y vuelve a conectarla eligiendo el nuevo espacio de trabajo (guía oficial: `https://mcp.leadsales.services/setup/claude`).
+   - Para cambiar a otro espacio de trabajo: abre **Customize → Connectors** en Claude, selecciona **Leadsales**, desconecta la cuenta y vuelve a conectarla eligiendo el nuevo espacio de trabajo (consulta la guía de configuración oficial de Leadsales en el listado del plugin).
 3. **Elegibilidad de plan y membresía (Disponibilidad General):**
    - El conector requiere un plan **Profesional** o **Avanzado** y una membresía activa en estado **`linked`**.
-   - Los espacios con plan **Básico** o sin suscripción activa son bloqueados durante la pantalla de conexión con un enlace para actualizar el plan en Leadsales (antes de emitir credenciales).
+   - Los espacios con plan **Básico** o sin suscripción activa son bloqueados durante la pantalla de conexión con un enlace para actualizar el plan en Leadsales (antes de completar la autorización).
    - Los usuarios con membresía `pending`, `unlinked` o `unlinking` no pueden conectar ni ejecutar lecturas o cambios hasta que un propietario/administrador active su usuario.
